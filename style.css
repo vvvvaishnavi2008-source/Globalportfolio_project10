@@ -1,0 +1,484 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    /* background-color: brown; */
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+    /* background-color: aqua; */
+}
+
+#main #section1{
+    width: 100%;
+    height: 100%;
+    /* background-color: rgb(26, 151, 155); */
+}
+
+#section1 #navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(5px);
+    padding: 0px 100px;
+    width: 100%;
+    height: 10%;
+    background-color: rgba(18, 18, 18, 0.218);
+    position: fixed;
+}
+
+#navbar #logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* width: 200px; */
+    height: 100%;
+    /* background-color: rgb(255, 210, 210); */
+}
+
+#navbar #menu_btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    width: 150px;
+    height: 70%;
+    gap: 5px;
+    background-color: rgb(35, 35, 35);
+}
+
+#menu_btn a{
+    color: aliceblue;
+    text-transform: uppercase;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+#menu_btn i{
+    color: white;
+}
+
+#section1 #main_content{
+    width: 100%;
+    height: 100%;
+    /* background-color: burlywood; */
+}
+
+#main_content #top_cont{
+    padding: 0px 100px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 80%;
+    /* background-color: yellow; */
+}
+
+#top_cont #left{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 10px;
+    width: 30%;
+    height: 100%;
+    /* background-color: blueviolet; */
+    padding-bottom: 30px;
+}
+
+#contact_btn  #circle{
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(242, 242, 242);
+
+}
+
+#left #hey_txt{
+    font-size: 30px;
+}
+
+#left #title{
+    font-size: 50px;
+}
+
+#left #decription{
+    font-size: 16px;
+}
+
+#left #contact_btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px 10px 10px 20px;
+    border-radius: 40px;
+    width: fit-content;
+    background-color: rgb(26, 26, 26);
+}
+
+#contact_btn a{
+    color: aliceblue;
+    text-decoration: none;
+}
+#top_cont #middle{
+    width: 30%;
+    height: 100%;
+    background-image: url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=687&auto=format&fit=crop");
+    background-size: cover;
+    border-bottom-left-radius: 200px;
+    border-bottom-right-radius: 200px;
+}
+#top_cont #right{
+    display: flex;
+    justify-content: right;
+    align-items: end;
+    width: 30%;
+    height: 100%;
+    padding-bottom: 50px;
+    /* background-color: rgb(22, 216, 168); */
+}
+
+#top_cont #right #about{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 200px;
+    height: 320px;
+    /* background-color: rgb(190, 253, 255); */
+}
+
+#about .details{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: right;
+    /* width: 80%; */
+    /* height: 83px; */
+    /* background-color: blueviolet; */
+}
+
+#about .details h1{
+    font-size: 28px;
+}
+
+#about .details p{
+    font-size: 16px;
+}
+
+#main_content #bottom_cont{
+    display: flex;
+    align-items: center;
+    padding: 0px 100px;
+    justify-content: space-between;
+    width: 100%;
+    height: 20%;
+    /* background-color: rgb(255, 142, 76); */
+
+}
+
+#bottom_cont .cards{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 17%;
+    /* height: 70%; */
+    /* background-color: greenyellow; */
+}
+
+#bottom_cont .cards h1{
+    font-size: 28px;
+}
+
+#bottom_cont .cards p{
+    font-size: 20px;
+}
+
+
+
+/* section2 */
+
+#main #section2{
+    padding: 0px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    height: 80%;
+    /* background-color: black; */
+}
+
+#section2 #trust{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    /* height: 20%; */
+    /* background-color: red; */
+}
+
+#section2 #brands{
+    display: flex;
+    flex-direction: column;
+    /* gap: 5px; */
+    width: 100%;
+    height: 30%;
+    /* background-color: greenyellow; */
+    border: 1px solid #d8d8d8;
+}
+
+#brands #top{
+    display: flex;
+    /* gap: 5px; */
+    width: 100%;
+    height: 50%;
+    border-bottom: 1px solid rgb(198, 198, 198) ;
+    /* background-color: yellow; */
+}
+
+#brands #bottom{
+     display: flex;
+    /* gap: 5px; */
+    width: 100%;
+    height: 50%;
+    /* background-color: rgb(13, 255, 0); */
+}
+
+#brands .companies{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: calc(100%/4);
+    height: 100%;
+    /* background-color: rgb(169, 248, 169); */
+    color: grey;
+    border-right: 1px solid rgb(198, 198, 198);
+
+}
+
+.companies i{
+    font-size: 30px;
+}
+
+.companies h1{
+    font-size: 20px;
+}
+
+
+/* section3 */
+
+#section3{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding: 0px 100px;
+    width: 100%;
+    height: 100%;
+    /* background-color: red; */
+}
+
+#section3 .projects{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 50%;
+    /* background-color: skyblue; */
+}
+
+#section3 #proj_2{
+    display: flex;
+    flex-direction: row-reverse;
+    /* background-color: violet; */
+}
+
+#section3 .projects .pro_img{
+    width: 40%;
+    height: 100%;
+    background-image: url("./image.png");
+    background-size: cover;
+    background-position: center;
+}
+
+
+#section3 .projects .pro_txt{
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    gap: 10px;
+    width: 55%;
+    height: 100%;
+    /* background-color: rgb(255, 251, 0); */
+}
+
+.pro_txt #contact_btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px 10px 10px 20px;
+    border-radius: 40px;
+    width: fit-content;
+    background-color: rgb(26, 26, 26);
+}
+
+.pro_txt h1{
+    font-size: 40px;
+    color: rgb(26, 26, 26);
+}
+
+.pro_txt p{
+    font-size: 17px;
+    color: rgb(26, 26, 26);
+}
+
+/* section4 */
+#section4{
+    padding: 0px 100px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 80%;
+    /* background-color: aqua; */
+    
+}
+
+#section4 #heading_txt{
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    width: 40%;
+    height: 100%;
+    /* background-color: blue; */
+}
+
+#section4 #disc_txt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 20px;
+    gap: 20px;
+    width: 50%;
+    height: 100%;
+    /* background-color: rgb(106, 246, 146); */
+}
+
+/* section5 */
+
+#section5{
+    padding: 0px 100px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 80%;
+    /* background-color: skyblue; */
+}
+
+
+
+#section5 #form_txt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40%;
+    height: 100%;
+    /* background-color: red; */
+}
+
+#form_txt h1{
+    font-size: 50px;
+}
+
+#form_txt p{
+    font-size: 20px;
+}
+
+#form_txt #heading_txt{
+    /* background-color: #fff; */
+}
+
+#form_txt #form_img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    /* height: 90%;  */
+    /* background-color: blue; */
+
+}
+
+#form_txt #form_img img{
+   width: 270px;
+}
+
+
+#section5 #user_form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: 100%;
+    /* background-color: rgb(87, 87, 87); */
+}
+
+#section5 #user_form form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 70%;
+    /* height: 60%; */
+    /* background-color: brown; */
+}
+
+form label{
+
+    font-size: 30px;
+    /* background-color: burlywood; */
+}
+
+form input{
+    /* background-color: blue; */
+    padding-left: 20px;
+    width: 100%;
+    height: 45px;
+}
+
+form textarea{
+    padding-left: 20px;
+
+    width: 100%;
+    height: 120px;
+}
+
+form button{
+    width: 90%;
+    height: 50px;
+    background-color: rgb(29, 29, 29);
+    border: none;
+    color: #d8d8d8;
+    font-size: 20px;
+}
+
+form .form_wrap{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 90%;
+    /* background-color: aquamarine; */
+}
+
+form ::placeholder{
+    font-size: 17px;
+}
